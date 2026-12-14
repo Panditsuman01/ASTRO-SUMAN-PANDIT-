@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASTRO SUMAN PANDIT | Vedic Astrology</title>
+<meta name="description" content="Explore Vedic Astrology, Kundli, Zodiac Signs and traditional astrology knowledge in Hindi and English.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#f5ead1;color:#351b17}
+header{padding:20px;text-align:center;border-bottom:1px solid #c7aa6c}
+.logo{font-size:27px;color:#792b2b;font-weight:bold}
+.tag{font-size:11px;letter-spacing:3px;margin-top:7px}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:16px}
+nav a{color:#54251f;text-decoration:none;border:1px solid #c9ae76;padding:9px 13px;border-radius:25px;font-size:14px}
+.hero{text-align:center;padding:55px 20px 45px;background:linear-gradient(150deg,#f8efd9,#e9d8af)}
+.symbol{font-size:80px;color:#a17b32}
+h1{font-size:34px;color:#702727;margin:15px 0}
+.hero p{line-height:1.8;max-width:550px;margin:auto;color:#654b3b}
+.btn{display:inline-block;background:#792323;color:white;padding:14px 25px;border:0;border-radius:9px;text-decoration:none;margin-top:22px;font-size:16px;cursor:pointer}
+section{padding:35px 18px;max-width:850px;margin:auto}
+h2{text-align:center;font-size:27px;color:#782c2c;margin-bottom:22px}
+.card{background:#fff8e9;border:1px solid #d4bd87;border-radius:16px;padding:22px;margin:15px 0;box-shadow:0 4px 12px #76501b12}
+.card h3{font-size:21px;margin-bottom:12px;color:#702727}
+.card p{line-height:1.7;color:#665044}
+form{display:grid;gap:13px}
+label{font-size:14px;font-weight:bold}
+input,select{width:100%;padding:13px;border:1px solid #c8b17d;border-radius:8px;background:#fffdf7;font-size:16px;color:#352019}
+button{font-family:inherit}
+.price{color:#852727;font-size:23px;font-weight:bold}
+footer{text-align:center;padding:30px;background:#542522;color:#fff0d4;line-height:2}
+.small{font-size:12px;color:#8b7561;margin-top:12px}
+@media(max-width:480px){h1{font-size:28px}.logo{font-size:23px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">✦ ASTRO SUMAN PANDIT ✦</div>
+<div class="tag">VEDIC ASTROLOGY • KUNDLI • KNOWLEDGE</div>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#kundli">Free Kundli</a>
+<a href="#reports">Reports</a>
+<a href="#about">About</a>
+</nav>
+
+<div class="hero" id="home">
+<div class="symbol">☾ ✧ ☼</div>
+<h1>आपकी कुंडली, शास्त्र के ज्ञान से</h1>
+<p>वैदिक ज्योतिष को सरल भाषा में समझें। ग्रह, राशि, नक्षत्र और जन्म कुंडली की दुनिया में आपका स्वागत है।</p>
+<a href="#kundli" class="btn">फ्री कुंडली बनाएं</a>
+</div>
+
+<section id="kundli">
+<h2>अपनी जन्म कुंडली बनाएं</h2>
+<div class="card">
+<h3>जन्म विवरण भरें</h3>
+<form id="kundliForm">
+<div>
+<label>आपका नाम</label>
+<input type="text" id="name" placeholder="अपना नाम लिखें" required>
+</div>
+<div>
+<label>जन्म तारीख</label>
+<input type="date" id="dob" required>
+</div>
+<div>
+<label>जन्म का समय</label>
+<input type="time" id="time" required>
+</div>
+<div>
+<label>जन्म स्थान</label>
+<input type="text" id="place" placeholder="शहर, जिला, देश" required>
+</div>
+<button class="btn" type="submit">कुंडली तैयार करें</button>
+</form>
+<p class="small">यह शुरुआती फॉर्म है। वास्तविक ग्रह गणना और कुंडली रिपोर्ट का इंजन अभी जोड़ा जाना बाकी है।</p>
+</div>
+</section>
+
+<section id="reports">
+<h2>हमारी ज्योतिष सेवाएं</h2>
+
+<div class="card">
+<h3>✧ संपूर्ण फलादेश रिपोर्ट</h3>
+<p>भाव, ग्रह, योग, दशा और अन्य ज्योतिषीय विवरण।</p>
+<div class="price">जल्द उपलब्ध</div>
+</div>
+
+<div class="card">
+<h3>✧ एक विषय का विश्लेषण</h3>
+<p>करियर, विवाह, धन और अन्य विषयों की पारंपरिक ज्योतिषीय व्याख्या।</p>
+<div class="price">जल्द उपलब्ध</div>
+</div>
+
+<div class="card">
+<h3>✧ कुंडली मिलान</h3>
+<p>दो जन्म कुंडलियों का पारंपरिक गुण मिलान।</p>
+<div class="price">जल्द उपलब्ध</div>
+</div>
+</section>
+
+<section id="about">
+<h2>हमारे बारे में</h2>
+<div class="card">
+<h3>ASTRO SUMAN PANDIT</h3>
+<p>हमारा उद्देश्य वैदिक ज्योतिष के पारंपरिक ज्ञान को सरल हिंदी और अंग्रेजी भाषा में लोगों तक पहुंचाना है। यहां आप ज्योतिष से जुड़ी शैक्षणिक जानकारी प्राप्त कर सकते हैं।</p>
+</div>
+</section>
+
+<footer>
+<strong>ASTRO SUMAN PANDIT</strong>
+<div>Vedic Astrology & Traditional Knowledge</div>
+<div class="small">ज्योतिषीय व्याख्याएं पारंपरिक मान्यताओं पर आधारित हैं, निश्चित भविष्यवाणी नहीं।</div>
+</footer>
+
+<script>
+document.getElementById("kundliForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("धन्यवाद! आपका जन्म विवरण फॉर्म तैयार है। वास्तविक कुंडली गणना सुविधा जल्द जोड़ी जाएगी।");
+});
+</script>
+
+</body>
+  </html>
+  
